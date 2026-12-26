@@ -9,7 +9,7 @@ A free Android app for learning speedcubing algorithms: study, spaced-repetition
 
 ## 主な機能 / Features
 
-- **手順の学習**: F2L、OLL、PLL、2x2 OLL / PBL、4x4 L2E / Parity、5x5 L2E、ピラミンクス LL / L4E、メガミンクス 4LLL。自分のセットも作れます。3D 表示とアニメーションつき。
+- **手順の学習**: F2L、OLL、PLL、2x2 OLL / PBL、4x4 L2E / Parity、5x5 L2E、ピラミンクス LL / L4E、メガミンクス 4LLL、スクエア1 Steps / EP。自分のセットも作れます。3D 表示とアニメーションつき。
 - **復習**: 間隔反復、クイズ、トレーニング。トレーニングには、3x3 のクロスの最短手を考える「クロス読み」もあります。
 - **向きごとのメイン手順**: OLL・PLL で、パターンの向きごとに別のメイン手順を設定できます。
 - **3D 入力**: キューブのステッカーをスワイプして手順を記録できます。2x2〜5x5 に対応し、同じ軸の回転は手順リストと同じ表記にまとまります。
@@ -18,6 +18,12 @@ A free Android app for learning speedcubing algorithms: study, spaced-repetition
 - **Virtual Cube**: 画面上のキューブを指で回して解くゲーム。2x2〜5x5 に対応。
 - **アップデートの確認**: 起動時と設定のボタンで、GitHub の公開リリースに新しいバージョンがないか確認します。あればアプリの中でダウンロードして更新できます(ダウンロードしたファイルは GitHub が示す SHA-256 と照合し、インストールはシステムの画面で確認します)。リリースページを開くこともできます。通信は確認とダウンロードだけで、データは送りません。
 - 日本語・English
+
+## アルゴリズムについて / Notes on the algorithms
+
+スクエア1のアルゴリズムは、AI で作ったプログラムで全パターンを計算し、回しやすさ(左手で持ち、右手で回す前提)と長さで評価して選んだものです。そのため、一般的に知られている手順とは違う可能性があります。
+
+The Square-1 algorithms were computed for every case with a program made with AI, and chosen by how easy they are to turn (left hand holds, right hand turns) and by length. They may differ from the commonly known ones.
 
 ## ダウンロード / Download
 

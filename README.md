@@ -37,24 +37,6 @@ Get the APK from [**Releases**](../../releases/latest). You need to allow instal
 
 [CHANGELOG.md](CHANGELOG.md) を参照してください。 / See [CHANGELOG.md](CHANGELOG.md).
 
-## 本物の APK かどうかの確認 / Verifying the APK
-
-このアプリはここの Releases でのみ配布します。ほかの場所で配られている APK は、改ざんや偽物の可能性があります。
-
-正規の APK の署名証明書の SHA-256 は次のとおりです。
-
-```
-ab32f7ce7bdf5d0923047772f6a4e4e15e41e5b2d7f5a9fe6b01734cde4046d2
-```
-
-確認方法(Android SDK の build-tools が必要):
-
-```
-apksigner verify --print-certs CubeAlgTrainer-x.y.z.apk
-```
-
-`Signer #1 certificate SHA-256 digest` が上の値と一致しなければ、使わないでください。各 Release には APK 自体の SHA-256 も載せています。
-
 ## 利用条件 / Terms
 
 [LICENSE](LICENSE) を参照してください。個人での利用は自由ですが、現時点でのAPK の再配布等は禁止とします。
